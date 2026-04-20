@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Maternal Health Disparities | The Lotus Assembly</title>
+<meta name="description" content="Black women die in childbirth at 3 times the rate of white women. 80% of those deaths are preventable. Learn why and what we can do." />
+<meta property="og:title" content="Maternal Health Disparities | The Lotus Assembly" />
+<meta property="og:description" content="Black women die in childbirth at 3 times the rate of white women. 80% of those deaths are preventable. Join The Lotus Assembly and help close the gap." />
+<meta property="og:type" content="website" />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #FFF8F3;
+  color: #2C1A0E;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.hero {
+  background: linear-gradient(135deg, #7B2D5E 0%, #A63D72 50%, #C45E8A 100%);
+  color: white;
+  padding: 44px 28px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -60px; right: -60px;
+  width: 200px; height: 200px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.07);
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: -80px; left: -40px;
+  width: 240px; height: 240px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.05);
+}
+
+.hero-ribbon {
+  display: inline-block;
+  background: rgba(255,255,255,0.18);
+  border: 1px solid rgba(255,255,255,0.35);
+  border-radius: 100px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 5px 18px;
+  margin-bottom: 18px;
+  color: #FFD6EC;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  font-weight: 900;
+  line-height: 1.12;
+  margin-bottom: 14px;
+  color: #fff;
+  position: relative;
+}
+
+.hero h1 span { color: #FFD6EC; }
+
+.hero p {
+  font-size: 15px;
+  line-height: 1.7;
+  max-width: 520px;
+  margin: 0 auto;
+  color: rgba(255,255,255,0.88);
+  position: relative;
+}
+
+.stat-bar { background: #6A2451; display: flex; }
+
+.stat-item {
+  flex: 1;
+  text-align: center;
+  padding: 16px 8px;
+  border-right: 1px solid rgba(255,255,255,0.15);
+}
+
+.stat-item:last-child { border-right: none; }
+
+.stat-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #FFD6EC;
+  display: block;
+  margin-bottom: 3px;
+}
+
+.stat-label {
+  font-size: 11px;
+  color: rgba(255,255,255,0.68);
+  line-height: 1.35;
+  display: block;
+}
+
+.section { padding: 30px 24px 0; }
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #7B2D5E;
+  margin-bottom: 4px;
+}
+
+.section-sub {
+  font-size: 13px;
+  color: #9B6070;
+  margin-bottom: 18px;
+  font-style: italic;
+}
+
+.what-box {
+  background: white;
+  border-radius: 16px;
+  padding: 22px;
+  border-left: 5px solid #C45E8A;
+  box-shadow: 0 2px 14px rgba(123,45,94,0.09);
+}
+
+.what-box p { font-size: 15px; line-height: 1.8; color: #3D2030; }
+.what-box strong { color: #7B2D5E; }
+
+.why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+.why-card {
+  background: white;
+  border-radius: 14px;
+  padding: 18px 16px;
+  box-shadow: 0 2px 10px rgba(123,45,94,0.08);
+  border-top: 3px solid #C45E8A;
+}
+
+.why-icon { font-size: 24px; margin-bottom: 10px; display: block; }
+.why-card h3 { font-size: 14px; font-weight: 600; color: #7B2D5E; margin-bottom: 6px; line-height: 1.3; }
+.why-card p  { font-size: 13px; color: #6B4A5A; line-height: 1.6; }
+
+.divider {
+  height: 2px;
+  background: linear-gradient(90deg, #C45E8A, #FFD6EC, transparent);
+  margin: 28px 24px 0;
+  border-radius: 2px;
+}
+
+.states-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px; }
+
+.state-pill {
+  background: white;
+  border-radius: 12px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  box-shadow: 0 1px 8px rgba(123,45,94,0.07);
+  border: 1px solid #F0D8E8;
+}
+
+.state-dot { width: 11px; height: 11px; border-radius: 50%; margin-top: 4px; flex-shrink: 0; }
+.state-dot.red   { background: #C45E8A; }
+.state-dot.amber { background: #E8A06A; }
+
+.state-pill .name   { font-size: 13px; font-weight: 600; color: #3D2030; display: block; line-height: 1.2; margin-bottom: 3px; }
+.state-pill .detail { font-size: 11px; color: #9B6070; line-height: 1.4; }
+
+.legend { display: flex; gap: 18px; margin-bottom: 12px; }
+.legend-item { display: flex; align-items: center; gap: 6px; font-size: 12px; color: #9B6070; }
+.legend-dot { width: 10px; height: 10px; border-radius: 50%; }
+
+.action-cards { display: flex; flex-direction: column; gap: 12px; }
+
+.action-card {
+  background: white;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  box-shadow: 0 2px 10px rgba(123,45,94,0.07);
+}
+
+.action-num {
+  width: 34px; height: 34px;
+  border-radius: 50%;
+  background: #7B2D5E;
+  color: white;
+  font-weight: 700; font-size: 15px;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  font-family: 'Playfair Display', serif;
+}
+
+.action-card h3 { font-size: 15px; font-weight: 600; color: #7B2D5E; margin-bottom: 5px; }
+.action-card p  { font-size: 13px; color: #6B4A5A; line-height: 1.65; }
+
+.band-card {
+  background: white;
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 2px 14px rgba(123,45,94,0.09);
+  border-bottom: 4px solid #C45E8A;
+}
+
+.band-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px; color: #7B2D5E; margin-bottom: 14px;
+}
+
+.band-idea {
+  display: flex; gap: 12px; align-items: flex-start;
+  margin-bottom: 14px; padding-bottom: 14px;
+  border-bottom: 1px solid #F0D8E8;
+}
+
+.band-idea:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+.band-emoji { font-size: 20px; flex-shrink: 0; margin-top: 1px; }
+.band-idea h4 { font-size: 14px; font-weight: 600; color: #3D2030; margin-bottom: 3px; }
+.band-idea p  { font-size: 13px; color: #6B4A5A; line-height: 1.6; }
+
+.source-note { font-size: 11px; color: #9B6070; margin-top: 8px; line-height: 1.6; font-style: italic; }
+
+.cta-section {
+  background: linear-gradient(135deg, #7B2D5E, #A63D72);
+  margin: 28px 24px 0;
+  border-radius: 20px;
+  padding: 32px 26px;
+  color: white;
+  text-align: center;
+}
+
+.cta-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px; font-weight: 700;
+  color: #fff; margin-bottom: 10px; line-height: 1.2;
+}
+
+.cta-section > p {
+  font-size: 14px; color: rgba(255,255,255,0.82);
+  line-height: 1.7; margin-bottom: 24px;
+}
+
+.form-input {
+  display: block; width: 100%;
+  background: rgba(255,255,255,0.14);
+  border: 1px solid rgba(255,255,255,0.35);
+  border-radius: 12px; padding: 13px 16px;
+  color: white; font-size: 14px;
+  font-family: 'DM Sans', sans-serif;
+  outline: none; margin-bottom: 10px;
+}
+
+.form-input::placeholder { color: rgba(255,255,255,0.5); }
+.form-input:focus { border-color: rgba(255,255,255,0.7); background: rgba(255,255,255,0.22); }
+
+.role-label { font-size: 13px; color: rgba(255,255,255,0.75); text-align: left; margin-bottom: 10px; }
+
+.role-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 18px; }
+
+.role-btn {
+  background: rgba(255,255,255,0.12);
+  border: 1.5px solid rgba(255,255,255,0.28);
+  border-radius: 10px; padding: 11px 8px;
+  color: rgba(255,255,255,0.82); font-size: 12px;
+  cursor: pointer; text-align: center;
+  font-family: 'DM Sans', sans-serif;
+  transition: all 0.15s; line-height: 1.4;
+}
+
+.role-btn:hover { background: rgba(255,255,255,0.22); color: white; }
+.role-btn.selected { background: white; color: #7B2D5E; border-color: white; font-weight: 600; }
+
+.submit-btn {
+  width: 100%; background: white; color: #7B2D5E;
+  border: none; border-radius: 12px; padding: 15px;
+  font-size: 16px; font-weight: 700;
+  font-family: 'Playfair Display', serif;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.18);
+}
+
+.submit-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 22px rgba(0,0,0,0.22); }
+.submit-btn:disabled { opacity: 0.7; cursor: not-allowed; transform: none; }
+
+.error-msg {
+  background: rgba(255,80,80,0.2);
+  border: 1px solid rgba(255,150,150,0.4);
+  border-radius: 10px; padding: 10px 14px;
+  font-size: 13px; color: #FFD0D0;
+  margin-bottom: 12px; display: none; text-align: left;
+}
+
+.success-box {
+  background: rgba(255,255,255,0.14);
+  border: 1px solid rgba(255,255,255,0.36);
+  border-radius: 14px; padding: 22px; display: none;
+}
+
+.success-box h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px; color: #FFD6EC; margin-bottom: 8px;
+}
+
+.success-box p { font-size: 14px; color: rgba(255,255,255,0.88); line-height: 1.65; }
+
+.tag {
+  display: inline-block; background: #F0D8E8; color: #7B2D5E;
+  border-radius: 100px; padding: 4px 12px;
+  font-size: 12px; font-weight: 600; margin: 3px 2px;
+}
+
+.lt-footer {
+  margin: 24px 24px 0;
+  background: white;
+  border-radius: 16px;
+  padding: 20px 22px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(123,45,94,0.08);
+  border: 1px solid #F0D8E8;
+}
+
+.lt-footer p { font-size: 13px; color: #3A5A8A; margin-bottom: 12px; line-height: 1.5; }
+
+.lt-footer-btn {
+  display: inline-block;
+  background: #7B2D5E;
+  color: white;
+  border-radius: 12px;
+  padding: 12px 28px;
+  font-size: 14px; font-weight: 700;
+  text-decoration: none;
+  font-family: 'DM Sans', sans-serif;
+  transition: opacity 0.15s;
+  margin: 4px;
+}
+
+.lt-footer-btn:hover { opacity: 0.85; }
+.lt-footer-btn.outline { background: #F3F7FF; color: #7B2D5E; border: 2px solid #7B2D5E; }
+
+.footer-note {
+  text-align: center; padding: 24px;
+  font-size: 12px; color: #9B6070; line-height: 1.8;
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-ribbon">The Lotus Assembly</div>
+  <h1>Why Are <span>Moms</span> Dying<br>in America?</h1>
+  <p>The U.S. has one of the highest rates of maternal death in the developed world and it does not have to be this way. Here is what is happening, why it matters, and what YOU can do.</p>
+</div>
+
+<div class="stat-bar">
+  <div class="stat-item">
+    <span class="stat-num">3x</span>
+    <span class="stat-label">Black women die at<br>3x the rate of white women</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num">80%</span>
+    <span class="stat-label">of maternal deaths<br>are preventable</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num">#1</span>
+    <span class="stat-label">U.S. ranks worst for<br>maternal deaths in rich nations</span>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">What Is a Maternal Health Disparity?</div>
+  <div class="section-sub">In plain terms</div>
+  <div class="what-box">
+    <p>A <strong>maternal health disparity</strong> means that some moms, based on their race, income, location, or background, are much more likely to get sick or die during pregnancy or after giving birth than others. <strong>This is not fair, and it is not accidental.</strong> It happens because of unequal access to doctors, hospitals, and quality care. It happens because some women's pain gets ignored. And it happens because of long histories of racism and poverty that still affect health today. <strong>Every woman deserves to survive and thrive when she becomes a mother.</strong></p>
+  </div>
+</div>
+
+<div class="section" style="padding-top:24px;">
+  <div class="section-title">Why This Matters</div>
+  <div class="section-sub">Real reasons that affect real families</div>
+  <div class="why-grid">
+    <div class="why-card">
+      <span class="why-icon">💔</span>
+      <h3>Babies lose their mothers</h3>
+      <p>Children who lose moms at birth face harder lives emotionally, financially, and long-term.</p>
+    </div>
+    <div class="why-card">
+      <span class="why-icon">🏥</span>
+      <h3>Care deserts exist</h3>
+      <p>Many rural and low-income areas have no OB doctor or maternity ward within a reasonable distance.</p>
+    </div>
+    <div class="why-card">
+      <span class="why-icon">🗣️</span>
+      <h3>Pain gets dismissed</h3>
+      <p>Studies show Black and Brown women's pain is consistently taken less seriously by medical providers.</p>
+    </div>
+    <div class="why-card">
+      <span class="why-icon">🔗</span>
+      <h3>Systemic inequality</h3>
+      <p>Chronic stress from racism, poverty, and lack of support makes pregnancy riskier for millions of women.</p>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<div class="section">
+  <div class="section-title">States with the Highest Rates</div>
+  <div class="section-sub">These states consistently rank among the worst for maternal mortality, especially for women of color</div>
+  <div class="legend">
+    <div class="legend-item">
+      <div class="legend-dot" style="background:#C45E8A;"></div>
+      <span>Highest risk</span>
+    </div>
+    <div class="legend-item">
+      <div class="legend-dot" style="background:#E8A06A;"></div>
+      <span>Elevated risk</span>
+    </div>
+  </div>
+  <div class="states-grid">
+    <div class="state-pill">
+      <div class="state-dot red"></div>
+      <div>
+        <span class="name">Mississippi</span>
+        <span class="detail">Highest rate in the nation with very limited rural care access</span>
+      </div>
+    </div>
+    <div class="state-pill">
+      <div class="state-dot red"></div>
+      <div>
+        <span class="name">Louisiana</span>
+        <span class="detail">Black women face 3 to 5x higher risk than white women here</span>
+      </div>
+    </div>
+    <div class="state-pill">
+      <div class="state-dot red"></div>
+      <div>
+        <span class="name">Georgia</span>
+        <span class="detail">High rates even in Atlanta despite access to major hospitals</span>
+      </div>
+    </div>
+    <div class="state-pill">
+      <div class="state-dot red"></div>
+      <div>
+        <span class="name">Arkansas</span>
+        <span class="detail">Rural hospital closures leave moms with few safe options</span>
+      </div>
+    </div>
+    <div class="state-pill">
+      <div class="state-dot amber"></div>
+      <div>
+        <span class="name">Texas</span>
+        <span class="detail">Huge care gaps in rural and border communities statewide</span>
+      </div>
+    </div>
+    <div class="state-pill">
+      <div class="state-dot amber"></div>
+      <div>
+        <span class="name">Alabama</span>
+        <span class="detail">Medicaid gaps leave many women uninsured postpartum</span>
+      </div>
+    </div>
+    <div class="state-pill">
+      <div class="state-dot amber"></div>
+      <div>
+        <span class="name">Indiana</span>
+        <span class="detail">Rising rates especially among Black mothers in urban areas</span>
+      </div>
+    </div>
+    <div class="state-pill">
+      <div class="state-dot amber"></div>
+      <div>
+        <span class="name">Missouri</span>
+        <span class="detail">Racial gap in maternal deaths is among the widest nationally</span>
+      </div>
+    </div>
+  </div>
+  <p class="source-note">Note: Disparities exist in every state. These consistently rank among the worst per CDC and peer-reviewed research.</p>
+</div>
+
+<div class="divider"></div>
+
+<div class="section">
+  <div class="section-title">What WE Can Do</div>
+  <div class="section-sub">Practical steps every woman can take right now</div>
+  <div class="action-cards">
+    <div class="action-card">
+      <div class="action-num">1</div>
+      <div>
+        <h3>Know the warning signs</h3>
+        <p>Severe headache, vision changes, chest pain, or heavy bleeding after birth are emergencies. Speak up loudly and bring someone who will advocate for you at every appointment.</p>
+      </div>
+    </div>
+    <div class="action-card">
+      <div class="action-num">2</div>
+      <div>
+        <h3>Support doula and midwife access</h3>
+        <p>Doulas reduce maternal complications by up to 50%. Advocate for insurance coverage and donate to programs that provide free doulas to low-income moms in your area.</p>
+      </div>
+    </div>
+    <div class="action-card">
+      <div class="action-num">3</div>
+      <div>
+        <h3>Vote and contact your lawmakers</h3>
+        <p>Support Medicaid expansion, which extends postpartum coverage to 12 months, and legislation like the MOMMA's Act. Your vote directly affects maternal care funding.</p>
+      </div>
+    </div>
+    <div class="action-card">
+      <div class="action-num">4</div>
+      <div>
+        <h3>Volunteer or donate locally</h3>
+        <p>Organizations like SisterSong, Black Mamas Matter Alliance, and March of Dimes need volunteers, fundraisers, and everyday community advocates right now.</p>
+      </div>
+    </div>
+    <div class="action-card">
+      <div class="action-num">5</div>
+      <div>
+        <h3>Share your story or listen to others</h3>
+        <p>Breaking the silence matters. If you have had a difficult birth experience, sharing it helps researchers, policymakers, and other women feel less alone and more empowered.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<div class="section">
+  <div class="section-title">How to Band Women Together</div>
+  <div class="section-sub">Turn this poster into a movement</div>
+  <div class="band-card">
+    <h3>Ideas to connect and organize:</h3>
+    <div class="band-idea">
+      <span class="band-emoji">📱</span>
+      <div>
+        <h4>Create a private group chat or community</h4>
+        <p>Invite local women to join. Share resources, organize meetups, and pair pregnant moms with volunteer birth companions in your zip code.</p>
+      </div>
+    </div>
+    <div class="band-idea">
+      <span class="band-emoji">☕</span>
+      <div>
+        <h4>Host a monthly Know Your Rights brunch</h4>
+        <p>Rotate homes or use a community center. Bring in a nurse, doula, or social worker once a quarter to teach women what care they are entitled to and how to demand it.</p>
+      </div>
+    </div>
+    <div class="band-idea">
+      <span class="band-emoji">🤝</span>
+      <div>
+        <h4>Build a Mutual Aid buddy system</h4>
+        <p>Match pregnant women with postpartum volunteers who can bring meals, watch older kids, or drive to appointments during the critical first 6 weeks after giving birth.</p>
+      </div>
+    </div>
+    <div class="band-idea">
+      <span class="band-emoji">📣</span>
+      <div>
+        <h4>Organize a letter-writing or phone-banking day</h4>
+        <p>Pick a local hospital or city hall. Write letters demanding transparency on maternal death rates, culturally competent care, and doula reimbursement programs in your area.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="cta-section">
+  <h2>Join The Lotus Assembly</h2>
+  <p>Fill in your info below and I will personally reach out by email to connect you with women in your area, share free resources about maternal health near you, and let you know how to get involved. You will not be left on a list. You will hear from me.</p>
+
+  <div id="form-area">
+    <div id="error-msg" class="error-msg"></div>
+    <input class="form-input" type="text"  id="f-name"   placeholder="Your first name" />
+    <input class="form-input" type="email" id="f-email"  placeholder="Your email address" />
+    <input class="form-input" type="text"  id="f-city"   placeholder="Your city and state" />
+    <input class="form-input" type="text"  id="f-county" placeholder="Your county (optional, helps us map gaps!)" />
+
+    <p class="role-label">I want to help by: <span style="color:rgba(255,255,255,0.45); font-size:11px;">(choose all that apply)</span></p>
+    <div class="role-row">
+      <div class="role-btn" onclick="toggleRole(this)">🤰 Supporting pregnant moms</div>
+      <div class="role-btn" onclick="toggleRole(this)">📚 Sharing education</div>
+      <div class="role-btn" onclick="toggleRole(this)">🗳️ Advocacy and voting</div>
+      <div class="role-btn" onclick="toggleRole(this)">💰 Donating and fundraising</div>
+    </div>
+
+    <button class="submit-btn" id="submit-btn" onclick="handleSubmit()">Count Me In. I Am With Her ♡</button>
+    <p style="font-size:11px; margin-top:12px; color:rgba(255,255,255,0.45);">No spam, ever. Unsubscribe anytime.</p>
+  </div>
+
+  <div class="success-box" id="success">
+    <h3>You are in, sister. ♡</h3>
+    <p>Thank you for standing up for moms everywhere. Check your email for next steps on how to connect with women in your area, access free resources, and take action this week.</p>
+    <p style="margin-top:12px;">Share this with 3 women you know. That is how movements begin.</p>
+    <div style="margin-top:16px;">
+      <span class="tag">#TheLotusAssembly</span>
+      <span class="tag">#BlackMamasMatter</span>
+      <span class="tag">#MaternalJustice</span>
+    </div>
+    <div style="margin-top:16px;">
+      <a href="https://linktr.ee/ladylotuss9" target="_blank" rel="noopener"
+         style="display:inline-block; background:white; color:#7B2D5E; border-radius:10px;
+                padding:10px 22px; font-size:13px; font-weight:700; text-decoration:none;
+                font-family:'DM Sans',sans-serif;">
+        Visit Our Linktree ↗
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="lt-footer">
+  <p>Join my Discord and socials for all things womanhood. Explore, connect, and get involved through my Linktree. Share it with every woman you know.</p>
+  <a class="lt-footer-btn" href="https://discord.gg/sbne7xQWW" target="_blank" rel="noopener">💬 Join the Discord ↗</a>
+  <a class="lt-footer-btn outline" href="https://linktr.ee/ladylotuss9" target="_blank" rel="noopener">🌿 Visit Linktree ↗</a>
+</div>
+
+<div class="footer-note">
+  <strong>All statistics verified from primary sources:</strong><br>
+  CDC Division of Reproductive Health · Black Mamas Matter Alliance · Commonwealth Fund · March of Dimes · ACOG<br><br>
+  <span class="tag">#TheLotusAssembly</span>
+  <span class="tag">#MaternalJustice</span>
+  <span class="tag">#BlackMamasMatter</span><br><br>
+  Print this. Post this. Share this. Every share saves lives.
+</div>
+
+<script>
+var APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxn7zM3jNUGYcGts9S1MEGKyXwQYdryn8kppBhha3AbXYreDuMjaHTImy5e7RBz56WOqw/exec";
+var SECRET_TOKEN    = "LadyLotus2024CircleOfMamas!Secure";
+var MAX_LEN         = 200;
+
+function toggleRole(el) {
+  el.classList.toggle('selected');
+}
+
+function sanitize(str) {
+  return str.replace(/<[^>]*>/g, "").replace(/[<>'"]/g, "").trim();
+}
+
+async function handleSubmit() {
+  var errBox = document.getElementById('error-msg');
+  errBox.style.display = 'none';
+
+  var name   = sanitize(document.getElementById('f-name').value);
+  var email  = sanitize(document.getElementById('f-email').value).toLowerCase();
+  var city   = sanitize(document.getElementById('f-city').value);
+  var county = sanitize(document.getElementById('f-county').value);
+
+  if (!name || !email) {
+    errBox.textContent = 'Please enter your first name and email to join!';
+    errBox.style.display = 'block';
+    return;
+  }
+
+  var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (!emailRegex.test(email)) {
+    errBox.textContent = 'Please enter a valid email address.';
+    errBox.style.display = 'block';
+    return;
+  }
+
+  var fields = [name, email, city, county];
+  for (var i = 0; i < fields.length; i++) {
+    if (fields[i].length > MAX_LEN) {
+      errBox.textContent = 'One of your entries is too long. Please shorten it and try again.';
+      errBox.style.display = 'block';
+      return;
+    }
+  }
+
+  var selectedRoles = [];
+  var btns = document.querySelectorAll('.role-btn.selected');
+  for (var j = 0; j < btns.length; j++) {
+    selectedRoles.push(sanitize(btns[j].textContent));
+  }
+
+  var btn = document.getElementById('submit-btn');
+  btn.disabled = true;
+  btn.textContent = 'Sending...';
+
+  try {
+    await fetch(APPS_SCRIPT_URL, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        token: SECRET_TOKEN,
+        name: name,
+        email: email,
+        city: city,
+        county: county,
+        roles: selectedRoles.join(', '),
+        source: "Maternal Health Poster"
+      })
+    });
+
+    document.getElementById('form-area').style.display = 'none';
+    document.getElementById('success').style.display = 'block';
+
+  } catch (err) {
+    btn.disabled = false;
+    btn.textContent = 'Count Me In. I Am With Her ♡';
+    errBox.textContent = 'Something went wrong. Please check your connection and try again.';
+    errBox.style.display = 'block';
+  }
+}
+</script>
+</body>
+</html>
